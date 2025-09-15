@@ -1,0 +1,57 @@
+.autocomplete-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+  position: relative;
+}
+
+input[type="text"] {
+  width: 300px;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #007bff;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 5px 0 0 0;
+  width: 320px;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: absolute;
+  top: 100%;
+  z-index: 1000;
+}
+
+li {
+  padding: 10px 15px;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s;
+}
+
+li:hover {
+  background-color: #f8f9fa;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+h1 {
+  font-size: 24px;
+  color: #333;
+}

@@ -1,0 +1,53 @@
+.tree-view-container {
+  width: auto;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: #fafafa;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.menu-list-container {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-list-container span {
+  display: flex;
+  align-items: center;
+}
+
+.menu-item-container {
+  padding: 6px 20px;
+  cursor: pointer;
+  user-select: none;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #222;
+  transition: background 0.15s, color 0.15s;
+  margin: 2px 0;
+}
+
+.menu-item-container:hover,
+.menu-item-container:focus {
+  background-color: #e5e5ea;
+  color: #0071e3;
+}
+
+.menu-item-label {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+.menu-item-icon {
+  margin-right: 10px;
+  color: #86868b;
+}
+
+.menu-item-children {
+  margin-left: 18px;
+  border-left: 1.5px solid #e5e5ea;
+  padding-left: 10px;
+}

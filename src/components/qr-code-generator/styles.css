@@ -1,0 +1,20 @@
+.qr-code-generator-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.qr-code-input-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.qr-code-output-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

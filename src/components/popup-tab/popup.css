@@ -1,0 +1,131 @@
+.popup-page {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.popup-page.show {
+    display: flex;
+    opacity: 1;
+    visibility: visible;
+}
+
+.popup-content {
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 90%;
+    box-sizing: border-box;
+
+    opacity: 0;
+    transform: scale(0.9);
+}
+
+.popup-page.show .popup-content {
+    animation: zoomIn 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55) forwards;
+}
+
+.popup-page.hide {
+    animation: fadeOut 0.3s forwards;
+}
+
+.popup-page.hide .popup-content {
+    animation: zoomOut 0.3s forwards;
+}
+
+.popup-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 1.5rem;
+}
+
+.popup-header h2 {
+    flex-grow: 1; 
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin: 0;
+    color: #333;
+}
+
+.close-modal-icon {
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #888;
+    transition: color 0.2s ease;
+    padding: 0.2rem;
+}
+
+.close-modal-icon:hover {
+    color: #333;
+}
+
+.popup-body {
+    flex-grow: 1;
+    min-height: 200px;
+    
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.popup-footer {
+    border-top: 1px solid #e0e0e0;
+    
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+
+    text-align: center; 
+
+    font-size: 0.85rem;
+    color: #999;
+}
+
+/* Animations using @keyframes */
+
+@keyframes zoomIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes zoomOut {
+    0% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+}
+
+@keyframes fadeOut {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
